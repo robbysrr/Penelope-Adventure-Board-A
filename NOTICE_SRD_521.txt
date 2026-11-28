@@ -1,0 +1,29 @@
+This work includes material from the System Reference Document 5.2.1 (SRD 5.2.1) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd.
+The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+The app adapts parts of the SRD into a curated calculation and spell-reference interface. The implementation is not a complete reproduction of the SRD.
+The Avarra characters, economy overlays, world concepts, original site design and other original elements are separate user-owned worldbuilding elements, to the extent the author holds those rights.
+No endorsement or affiliation with Wizards of the Coast is implied.
+
+The local integration includes selected rules and builder modules from the owner's GwenTable source, revision 89ad5dc2d11dbe30cf0b31029d07a45ce97e69a4. See docs/GWENTABLE_VENDOR_SHA256SUMS in the source package.
+
+Additional notices
+
+Half-Elf and Half-Orc traits are adapted from System Reference Document 5.1 by Wizards of the Coast LLC, licensed under CC BY 4.0. Sources and license appear in the site footer.
+
+Lucide item icons
+
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
